@@ -26,7 +26,7 @@
     "require": "./dist/index.cjs"
   },
   "author": "XIBO WANG <xibowangmelb@gmail.com>",
-  "license": "ISC",
+  "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.11.19",
     "tsup": "^8.0.2",
